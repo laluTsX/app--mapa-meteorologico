@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador Geográfico Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <p class="author">Mtro. René Peña Martínez</p>
+            <h1>Localizador Geográfico Global</h1>
+            <p class="description">
+                Consumo de API OpenStreetMap con control de versiones integral. 
+                Por <span id="student-name">Coloca tu nombre completo</span>
+            </p>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    placeholder="Introduce un lugar (ej. Monterrey, Madrid)..."
+                    aria-label="Ingresa el nombre de una ciudad o lugar"
+                >
+                <button id="search-btn">Consultar API</button>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div id="weather-card" class="weather-card">
+                <p class="default-message">
+                    Introduce una ubicación para desplegar las coordenadas y 
+                    descripción geográfica.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - Buscador Geográfico Profesional</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
